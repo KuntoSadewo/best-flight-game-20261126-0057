@@ -1,0 +1,19 @@
+/* Kestrel Run: the page is nothing but the canvas — the game paints
+   everything, cockpit included, so the stylesheet only sets the stage. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #10151b;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+}
